@@ -33,7 +33,7 @@
     }
   ],
   "install": {
-    "claude_code": "claude mcp add memoriant-docforce-skill",
+    "claude_code": "git clone https://github.com/NathanMaine/memoriant-docforce-skill ~/.claude/skills/memoriant-docforce-skill",
     "codex": "codex install NathanMaine/memoriant-docforce-skill",
     "gemini": "gemini extension install NathanMaine/memoriant-docforce-skill"
   }

@@ -28,15 +28,13 @@ Built on the methodology of [`NathanMaine/living-docforce-agent`](https://github
 
 ### Claude Code
 
-```bash
-claude mcp add memoriant-docforce-skill
-```
-
-Or clone locally:
+Clone into your skills directory; Claude Code loads it on the next session as `memoriant-docforce-skill@skills-dir`:
 
 ```bash
-git clone https://github.com/NathanMaine/memoriant-docforce-skill ~/.claude/plugins/memoriant-docforce-skill
+git clone https://github.com/NathanMaine/memoriant-docforce-skill ~/.claude/skills/memoriant-docforce-skill
 ```
+
+Or, for a single session, run `claude --plugin-dir <path-to-clone>`.
 
 ### Codex CLI
 

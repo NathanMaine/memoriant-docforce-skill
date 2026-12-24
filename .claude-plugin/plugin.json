@@ -18,6 +18,5 @@
     "claude-code",
     "skill"
   ],
-  "skills": "./skills/",
-  "agents": "./agents/"
+  "skills": "./skills/"
 }
