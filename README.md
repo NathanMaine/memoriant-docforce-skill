@@ -10,6 +10,20 @@ Built on the methodology of [`NathanMaine/living-docforce-agent`](https://github
 
 ---
 
+<!-- current-status:start -->
+## Current status
+
+Last update applied: 2026-12-27.
+
+**Changed in this update**
+
+- Updated `.gitignore`.
+
+**Checked**
+
+- On macOS: 3 tests pass.
+<!-- current-status:end -->
+
 ## What It Does
 
 1. Loads a scope config specifying which code, config, and doc files to compare (or infers scope from natural language).
